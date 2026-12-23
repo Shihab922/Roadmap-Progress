@@ -1,24 +1,14 @@
 {
- "done": {
-  "s1-1": true,
-  "s1-2": true,
-  "s1-3": true,
-  "s1-4": true,
-  "s1-5": true,
-  "s1-6": true,
-  "s1-7": true,
-  "s1-8": true,
-  "s1-0": true
- },
+ "done": {},
  "flags": {},
  "notes": {},
  "passed": {},
  "drills": {},
  "pomos": 0,
- "lastLesson": "s1-1",
+ "lastLesson": "s1-0",
  "theme": "dark",
- "lang": "ar",
- "updatedAt": 1797823564402,
+ "lang": "en",
+ "updatedAt": 1797985607020,
  "sys": {
   "focusMin": 25,
   "breakMin": 5,
