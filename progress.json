@@ -1,23 +1,24 @@
 {
  "done": {
   "s1-0": true,
-  "s1-1": true
+  "s1-1": true,
+  "s1-2": true
  },
  "flags": {},
  "notes": {},
  "passed": {},
  "drills": {},
  "pomos": 0,
- "lastLesson": "s1-1",
+ "lastLesson": "s1-2",
  "theme": "dark",
  "lang": "en",
- "updatedAt": 1798203925227,
+ "updatedAt": 1798205470902,
  "labs": [],
  "checks": {},
  "certs": {},
  "snips": [],
  "days": {
-  "2026-12-25": 2
+  "2026-12-25": 3
  },
  "sys": {
   "focusMin": 25,
