@@ -8,17 +8,18 @@
   "s1-6": true,
   "s1-7": true,
   "s1-8": true,
-  "s1-0": true
+  "s1-0": true,
+  "s2-3": true
  },
  "flags": {},
  "notes": {},
  "passed": {},
  "drills": {},
  "pomos": 0,
- "lastLesson": "s2-2",
+ "lastLesson": "s2-4",
  "theme": "dark",
  "lang": "ar",
- "updatedAt": 1798566676798,
+ "updatedAt": 1798566745857,
  "sys": {
   "focusMin": 25,
   "breakMin": 5,
