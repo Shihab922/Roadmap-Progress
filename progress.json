@@ -11,24 +11,25 @@
   "s1-0": true,
   "s2-3": true,
   "s2-2": true,
-  "s2-1": true
+  "s2-1": true,
+  "s2-0": true
  },
  "flags": {},
  "notes": {},
  "passed": {},
  "drills": {},
  "pomos": 0,
- "lastLesson": "s2-1",
+ "lastLesson": "s2-0",
  "theme": "oled",
  "lang": "en",
- "updatedAt": 1798749561553,
+ "updatedAt": 1798749562393,
  "labs": [],
  "checks": {},
  "certs": {},
  "snips": [],
  "days": {
   "2026-12-25": 4,
-  "2026-12-31": 2
+  "2026-12-31": 3
  },
  "tasks": {},
  "sys": {
