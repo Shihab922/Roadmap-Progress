@@ -9,17 +9,28 @@
   "s1-7": true,
   "s1-8": true,
   "s1-0": true,
-  "s2-3": true
+  "s2-3": true,
+  "s2-2": true,
+  "s2-1": true
  },
  "flags": {},
  "notes": {},
  "passed": {},
  "drills": {},
  "pomos": 0,
- "lastLesson": "s2-4",
- "theme": "dark",
- "lang": "ar",
- "updatedAt": 1798566745857,
+ "lastLesson": "s2-1",
+ "theme": "oled",
+ "lang": "en",
+ "updatedAt": 1798749561553,
+ "labs": [],
+ "checks": {},
+ "certs": {},
+ "snips": [],
+ "days": {
+  "2026-12-25": 4,
+  "2026-12-31": 2
+ },
+ "tasks": {},
  "sys": {
   "focusMin": 25,
   "breakMin": 5,
